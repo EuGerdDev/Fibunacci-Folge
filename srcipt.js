@@ -11,7 +11,7 @@ function compute(){
     count += 1;
     document.getElementById("count").textContent = count;
     let fibunacci = document.getElementById("fibunacci");
-    fibunacci.innerHTML += `<span class="number" >${threelocal}</span>`;
+    fibunacci.innerHTML += `<span class="number" >${threelocal.toLocaleString('de-DE', {minimumFractionDigits: 0, maximumFractionDigits: 2})}</span>`;
     
 
 }
